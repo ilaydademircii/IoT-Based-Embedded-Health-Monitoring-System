@@ -286,10 +286,10 @@ void setupMLX()
 
 // WiFi bağlantı bilgileri
 const char *ssid = "emir";
-const char *password = "12345678a";
+const char *password = "******";
 
 // Firebase bağlantı bilgileri
-#define API_KEY "**********************"
+#define API_KEY "******"
 
 #define DATABASE_URL "*****************************"
 
@@ -305,8 +305,8 @@ const unsigned long FIREBASE_UPDATE_INTERVAL = 5000; // Her 5 saniyede bir günc
 // Kullanıcı kimlik bilgileri
 // #define USER_EMAIL "emir@hotmail.com" // Kullanıcı e-posta adresi
 #define USER_EMAIL "ilaydademirci571@gmail.com" // Kullanıcı e-posta adresi
-// #define USER_PASSWORD "123456" // Kullanıcı şifresi
-#define USER_PASSWORD "Zehra123" // Kullanıcı şifresi
+// #define USER_PASSWORD "******" // Kullanıcı şifresi
+#define USER_PASSWORD "******" // Kullanıcı şifresi
 String USER_EMAIL_STR(USER_EMAIL);
 
 // Firebase veri yolu oluşturucu (userEmail'i dönüştürerek kullan)
